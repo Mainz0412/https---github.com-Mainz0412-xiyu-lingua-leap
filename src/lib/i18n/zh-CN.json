@@ -1,0 +1,599 @@
+{
+  "app": {
+    "name": "智语星辰"
+  },
+  "nav": {
+    "home": "主页",
+    "dictionary": "词典",
+    "hundredWords": "百字斩",
+    "community": "社区",
+    "aiTeacher": "西芋老师AI",
+    "listening": "每日中文听力",
+    "games": "小游戏",
+    "audioCollection": "音频采集",
+    "settings": "偏好设置",
+    "searchPlaceholder": "搜索全站内容、词汇、帖子...",
+    "accountSettings": "账户设置",
+    "logout": "退出登录",
+    "login": "登录",
+    "register": "注册"
+  },
+  "welcome": {
+    "title": "欢迎来到西芋老师",
+    "subtitle": "国际中文教学平台",
+    "hundredWords": {
+      "title": "百字斩",
+      "description": "练习汉语发音与口语对话"
+    },
+    "culture": {
+      "title": "文化课程",
+      "description": "了解丰富多彩的中国文化"
+    },
+    "scene": {
+      "title": "场景学习",
+      "description": "通过真实场景学习实用中文"
+    },
+    "aiTeacher": {
+      "title": "西芋老师AI",
+      "description": "与数字人对话交流"
+    },
+    "listening": {
+      "title": "每日中文听力",
+      "description": "收听每日精选音频内容"
+    }
+  },
+  "home": {
+    "hotTopics": {
+      "title": "本周热议",
+      "subtitle": "文化潮流风向标",
+      "viewMore": "查看更多热点",
+      "loadError": "加载热议话题失败"
+    },
+    "dailyPoetry": {
+      "learnBackground": "了解背景"
+    },
+    "community": {
+      "title": "社区精选",
+      "viewDetails": "查看详情",
+      "loadError": "加载社区帖子失败"
+    },
+    "listening": {
+      "title": "每日中文听力",
+      "subtitle": "本期推荐",
+      "description": "精选听力材料，提升你的中文语感",
+      "enterSection": "进入听力专区",
+      "loadError": "加载听力推荐失败"
+    },
+    "vocabulary": {
+      "title": "今日推荐词汇",
+      "learnMore": "学习更多词汇...",
+      "loadError": "加载推荐词汇失败"
+    },
+    "errors": {
+      "poetry": "加载每日诗词失败",
+      "posts": "加载社区帖子失败",
+      "listening": "加载听力推荐失败",
+      "vocabulary": "加载推荐词汇失败"
+    },
+    "time": {
+      "ago": "前"
+    }
+  },
+  "community": {
+    "pageTitle": "社区",
+    "backToCommunity": "返回社区",
+    "hotTopics": {
+      "title": "本站热点"
+    },
+    "post": {
+      "placeholder": "说点什么...",
+      "publishButton": "发布",
+      "publishingButton": "发布中...",
+      "publishError": "发布失败",
+      "likeError": "点赞失败",
+      "loadError": "无法加载帖子，请稍后重试。",
+      "loadPostsError": "获取帖子失败",
+      "anonymousUser": "匿名",
+      "verified": "已认证"
+    },
+    "tabs": {
+      "latest": "最新",
+      "trending": "热门"
+    },
+    "comments": {
+      "title": "评论",
+      "placeholder": "写下你的想法...",
+      "commentPlaceholder": "写下评论",
+      "submitButton": "发表评论",
+      "sendButton": "发送",
+      "loadError": "获取评论失败",
+      "submitError": "发表评论失败",
+      "currentUser": "我"
+    },
+    "actions": {
+      "comment": "评论",
+      "like": "点赞"
+    }
+  },
+  "listening": {
+    "daily": {
+      "title": "每日听力",
+      "hotRecommendations": "热门推荐",
+      "hskExams": "HSK真题",
+      "loadError": "无法加载每日听力数据，请稍后再试。"
+    },
+    "content": {
+      "backToListening": "返回听力专区",
+      "audioPlay": "音频播放",
+      "videoPlayer": "视频播放器",
+      "clickToPlay": "点击播放视频内容",
+      "transcript": "听力文本",
+      "transcriptDescription": "跟随音频阅读，提高理解能力",
+      "showTranscript": "显示文本",
+      "hideTranscript": "隐藏文本",
+      "studyTips": "学习建议",
+      "relatedContent": "相关内容",
+      "comments": "评论",
+      "writeThoughts": "写下你的想法...",
+      "publishComment": "发表评论",
+      "currentUser": "我",
+      "difficulty": {
+        "beginner": "初级",
+        "intermediate": "中级",
+        "advanced": "高级"
+      },
+      "studySteps": {
+        "step1": "第一遍：专心听，不看文本，理解大意",
+        "step2": "第二遍：边听边看文本，注意发音和语调",
+        "step3": "第三遍：跟读练习，模仿语音语调"
+      },
+      "actions": {
+        "download": "下载音频",
+        "share": "分享"
+      },
+      "relatedItems": {
+        "calligraphy": "中国书法艺术",
+        "festivals": "传统节日习俗",
+        "poetry": "古诗词朗诵",
+        "video": "视频",
+        "audio": "音频"
+      }
+    },
+    "categories": {
+      "title": "专辑分类",
+      "textbooks": "中文教材",
+      "news": "中文新闻",
+      "culture": "中国文化",
+      "subCategories": {
+        "hskListening": "HSK考试听力",
+        "hskResources": "HSK课本资源",
+        "cctvNews": "CCTV新闻",
+        "localNews": "地方新闻",
+        "socialLife": "社会生活",
+        "traditionalCulture": "传统文化",
+        "modernChina": "当代中国"
+      }
+    },
+    "level": {
+      "title": "请选择你的汉语水平",
+      "beginner": "零基础",
+      "hsk1-2": "HSK 1-2级",
+      "hsk3-4": "HSK 3-4级",
+      "hsk5-6": "HSK 5-6级",
+      "advanced": "高级",
+      "messages": {
+        "general": "很好！我会为你提供适合你水平的内容。",
+        "beginnerEncouragement": "从零开始学习中文，太棒了！我会慢慢教你基础知识。",
+        "advancedEncouragement": "哇！你已经是高级水平了，让我们一起提高到更专业的程度吧！"
+      }
+    }
+  },
+  "dictionary": {
+    "searchPlaceholder": "搜索词语",
+    "searchButton": "搜索",
+    "searchingButton": "搜索中...",
+    "playAudio": "播放发音",
+    "followReading": "跟读",
+    "writeCharacter": "写字",
+    "baikeLink": "百度百科",
+    "strokeOrder": "笔顺演示",
+    "strokeOrderLoading": "笔顺动画加载中...",
+    "strokeOrderNoChinese": "当前词条暂无可展示的汉字笔顺。",
+    "strokeOrderLoadFailed": "笔顺动画加载失败，请稍后重试。",
+    "noResults": "未找到结果",
+    "noResultsDescription": "请尝试其他关键词。",
+    "errors": {
+      "searchFailed": "搜索失败",
+      "searchFailedDescription": "无法获取词典数据",
+      "pronunciationFailed": "评估失败",
+      "pronunciationFailedDescription": "无法完成发音评估",
+      "strokesFailed": "检查失败",
+      "strokesFailedDescription": "无法完成笔画检查"
+    },
+    "feedback": {
+      "pronunciationCorrect": "发音正确",
+      "pronunciationNeedsImprovement": "发音需要改进",
+      "strokeOrderCorrect": "笔画顺序正确",
+      "strokeOrderIncorrect": "笔画有误"
+    }
+  },
+  "duel": {
+    "title": "开始语言对决",
+    "gameTitle": "语言对决",
+    "playerNamesPlaceholder": "输入玩家名称，用逗号分隔",
+    "targetScorePlaceholder": "目标分数，默认为3",
+    "startButton": "开始对决",
+    "startRecording": "开始录音",
+    "stopAndSubmit": "停止并提交",
+    "playAgain": "再来一局",
+    "currentSentence": "当前句子：",
+    "currentTurn": "轮到：",
+    "scoreTitle": "比分 (目标 {target})",
+    "winner": "胜者：",
+    "score": "得分 {score}",
+    "errors": {
+      "enterPlayerNames": "请输入玩家名称，使用逗号分隔",
+      "cannotStartGame": "无法开始游戏",
+      "recordingUnavailable": "录音功能不可用",
+      "recordingUnavailableDescription": "请检查麦克风权限设置",
+      "recordingInstanceUnavailable": "无法获取录音实例",
+      "submitFailed": "提交失败"
+    }
+  },
+  "pronunciation": {
+    "title": "百字斩",
+    "welcomeMessage": "欢迎来到百字斩。请先选择你的汉语水平，然后我们就可以开始练习了！",
+    "startPractice": "开始练习",
+    "practiceResults": "练习结果",
+    "returnToPracticeSelection": "返回练习选择",
+    "currentScore": "当前得分:",
+    "progress": "进度",
+    "preparingRecording": "正在准备录音设备，请稍候...",
+    "loadingVocabulary": "正在加载词汇...",
+    "recording": "录音中...",
+    "listenPronunciation": "听发音",
+    "startRecording": "点击开始",
+    "stopRecording": "停止录音",
+    "practiceComplete": "练习完成！你的得分是 {correct}/{total}。看看你的详细成绩吧！",
+    "welcomeBack": "欢迎回到百字斩。请选择您的汉语水平，或开始新的练习！",
+    "nextWord": "请读出下一个词语：\"{word}\"",
+    "retryWord": "再试一次：\"{word}\"",
+    "startPracticeWord": "让我们开始练习吧！请读出这个词语：\"{word}\"",
+    "noVocabularyAvailable": "抱歉，当前没有可练习的词汇。您可以尝试选择其他级别。",
+    "levelPrepared": "已为您准备了 {count} 个{level}词语练习",
+    "noVocabularyForLevel": "当前级别没有可用的词汇，请尝试其他级别。",
+    "levels": {
+      "beginner": "初级",
+      "hsk1-2": "HSK 1-2级",
+      "hsk3-4": "HSK 3-4级",
+      "hsk5-6": "HSK 5-6级",
+      "advanced": "高级"
+    },
+    "errors": {
+      "noVocabulary": "没有词汇",
+      "noVocabularyDescription": "当前级别没有可用的词汇，请尝试其他级别。",
+      "dataLoadError": "数据加载错误",
+      "dataLoadErrorDescription": "无法加载词汇数据，请稍后再试",
+      "cannotStartPractice": "无法开始练习",
+      "cannotStartPracticeDescription": "没有可供练习的词汇。请选择其他级别或检查网络连接。",
+      "scoreDetailsFailed": "获取详细评分失败",
+      "scoreDetailsFailedDescription": "将显示基础评分信息。",
+      "audioPlayError": "音频播放错误",
+      "audioPlayErrorDescription": "无法播放示范音频",
+      "recordingUnavailable": "录音功能不可用",
+      "recordingUnavailableDescription": "无法初始化录音功能，请检查麦克风权限设置。",
+      "verificationFailed": "对不起，验证发音时出现了问题。请再试一次。"
+    },
+    "scoreDisplay": {
+      "moduleTitle": "百字斩",
+      "score": "得分",
+      "accuracy": "准确率",
+      "completionTime": "完成时间",
+      "xpEarned": "获得经验",
+      "streakDays": "学习连续",
+      "days": "天",
+      "pronunciationScore": "发音评分",
+      "toneScore": "声调评分",
+      "fluencyScore": "流利度评分",
+      "nextLevelProgress": "下一级进度",
+      "nextLevelDescription": "再获得 {remaining}% 经验值即可升级",
+      "noDataFound": "未找到练习数据",
+      "messages": {
+        "excellent": "太棒了！你的表现非常出色！",
+        "good": "做得好！继续努力！",
+        "fair": "不错的尝试！还有进步空间。",
+        "needsImprovement": "继续练习，你会进步的！"
+      }
+    }
+  },
+  "auth": {
+    "appName": "智语星辰",
+    "login": {
+      "title": "登录",
+      "subtitle": "欢迎回来！请登录您的账户",
+      "description": "输入您的邮箱和密码来访问您的账户",
+      "emailLabel": "邮箱地址",
+      "emailPlaceholder": "your.email@example.com",
+      "passwordLabel": "密码",
+      "passwordPlaceholder": "输入您的密码",
+      "rememberMe": "记住我",
+      "forgotPassword": "忘记密码？",
+      "loginButton": "登录",
+      "noAccount": "还没有账户？",
+      "registerLink": "立即注册",
+      "success": "登录成功",
+      "error": "登录失败，请检查信息"
+    },
+    "register": {
+      "title": "注册",
+      "subtitle": "创建您的学习账户，开始中文学习之旅",
+      "description": "填写以下信息创建您的账户",
+      "usernameLabel": "用户名",
+      "usernamePlaceholder": "选择一个用户名",
+      "emailLabel": "邮箱地址",
+      "emailPlaceholder": "your.email@example.com",
+      "passwordLabel": "密码",
+      "passwordPlaceholder": "创建一个强密码",
+      "confirmPasswordLabel": "确认密码",
+      "confirmPasswordPlaceholder": "再次输入密码",
+      "agreeToTerms": "我同意",
+      "termsOfService": "服务条款",
+      "and": "和",
+      "privacyPolicy": "隐私政策",
+      "createAccountButton": "创建账户",
+      "hasAccount": "已有账户？",
+      "loginLink": "立即登录",
+      "success": "注册成功",
+      "error": "注册失败，请稍后再试"
+    }
+  },
+  "settings": {
+    "account": {
+      "backToHome": "返回主页",
+      "verified": "已验证",
+      "joinedOn": "加入于",
+      "learningStats": "学习统计",
+      "studyDays": "学习天数",
+      "vocabulary": "词汇量",
+      "listeningTime": "听力时长",
+      "communityPosts": "社区帖子",
+      "basicInfo": "基本信息",
+      "basicInfoDescription": "管理您的个人资料信息",
+      "editProfile": "编辑资料",
+      "cancelEdit": "取消编辑",
+      "usernameLabel": "用户名",
+      "emailLabel": "邮箱地址",
+      "locationLabel": "所在地",
+      "bioLabel": "个人简介",
+      "saveChanges": "保存更改",
+      "securitySettings": "安全设置",
+      "securityDescription": "管理您的账户安全",
+      "password": "密码",
+      "passwordLastChanged": "上次更改：30天前",
+      "changePassword": "更改密码",
+      "twoFactorAuth": "两步验证",
+      "twoFactorDescription": "为您的账户添加额外保护",
+      "enable": "启用",
+      "loginDevices": "登录设备",
+      "loginDevicesDescription": "管理已登录的设备",
+      "viewDevices": "查看设备",
+      "dangerZone": "危险操作",
+      "dangerDescription": "这些操作不可逆转，请谨慎操作",
+      "deleteAccount": "删除账户",
+      "deleteAccountDescription": "永久删除您的账户和所有数据",
+      "deleteAccountButton": "删除账户"
+    },
+    "preferences": {
+      "backToHome": "返回主页",
+      "title": "偏好设置",
+      "subtitle": "个性化您的学习体验",
+      "saveSettings": "保存设置",
+      "general": "常规设置",
+      "generalDescription": "语言、主题和显示偏好",
+      "interfaceLanguage": "界面语言",
+      "simplifiedChinese": "简体中文",
+      "traditionalChinese": "繁體中文",
+      "english": "English",
+      "japanese": "日本語",
+      "korean": "한국어",
+      "themeAppearance": "主题外观",
+      "lightMode": "浅色模式",
+      "darkMode": "深色模式",
+      "followSystem": "跟随系统",
+      "fontSize": "字体大小",
+      "audio": "音频设置",
+      "audioDescription": "听力和媒体播放偏好",
+      "playbackSpeed": "播放速度",
+      "autoPlay": "自动播放",
+      "autoPlayDescription": "进入听力页面时自动开始播放",
+      "notifications": "通知设置",
+      "notificationsDescription": "管理您接收的通知类型",
+      "dailyReminder": "每日学习提醒",
+      "dailyReminderDescription": "提醒您保持学习习惯",
+      "newContent": "新内容通知",
+      "newContentDescription": "有新的听力或文章时通知",
+      "communityUpdates": "社区动态",
+      "communityUpdatesDescription": "关注的用户发布新内容时通知",
+      "achievements": "成就通知",
+      "achievementsDescription": "获得新成就时通知",
+      "privacy": "隐私设置",
+      "privacyDescription": "控制您的信息可见性",
+      "publicProfile": "公开个人资料",
+      "publicProfileDescription": "其他用户可以查看您的基本信息",
+      "showProgress": "显示学习进度",
+      "showProgressDescription": "在个人资料中显示学习统计",
+      "allowMessages": "允许私信",
+      "allowMessagesDescription": "其他用户可以给您发送私信",
+      "learning": "学习偏好",
+      "learningDescription": "个性化您的学习体验",
+      "difficultyLevel": "难度级别",
+      "beginner": "初级 (HSK 1-2)",
+      "intermediate": "中级 (HSK 3-4)",
+      "advanced": "高级 (HSK 5-6)",
+      "nativeLevel": "母语水平",
+      "dailyGoal": "每日学习目标 (分钟)",
+      "15minutes": "15分钟",
+      "30minutes": "30分钟",
+      "1hour": "1小时",
+      "2hours": "2小时",
+      "contentType": "偏好内容类型",
+      "mixedContent": "混合内容",
+      "listeningPriority": "听力优先",
+      "readingPriority": "阅读优先",
+      "cultureContent": "文化内容",
+      "newsContent": "新闻资讯"
+    },
+    "panel": {
+      "userInfo": "用户信息",
+      "loginStatus": "登录状态",
+      "loggedIn": "已登录",
+      "notLoggedIn": "未登录",
+      "username": "用户名",
+      "learningStats": "学习统计",
+      "completedLessons": "已完成课程",
+      "studyTimeHours": "学习时长(小时)",
+      "streakDays": "连续学习天数",
+      "vocabularyMastered": "掌握词汇",
+      "lastStudy": "上次学习：{days} 天前",
+      "activeStreak": "连续学习中",
+      "appSettings": "应用设置",
+      "theme": "主题",
+      "light": "浅色",
+      "dark": "深色",
+      "system": "跟随系统",
+      "interfaceLanguage": "界面语言",
+      "chinese": "中文",
+      "english": "English",
+      "chineseProficiency": "中文水平",
+      "beginnerLevel": "初学者",
+      "hsk1-2": "HSK 1-2",
+      "hsk3-4": "HSK 3-4",
+      "hsk5-6": "HSK 5-6",
+      "advancedLevel": "高级",
+      "showDigitalHuman": "显示数字人",
+      "showDigitalHumanDescription": "在支持的页面显示AI数字人助手",
+      "soundEffects": "声音效果",
+      "soundEffectsDescription": "启用应用内声音和语音反馈",
+      "autoSaveProgress": "自动保存进度",
+      "autoSaveProgressDescription": "自动保存学习进度到本地",
+      "dataManagement": "数据管理",
+      "storageUsage": "存储使用情况",
+      "storageUsed": "已使用 {used} MB / {total} MB",
+      "exportData": "导出数据",
+      "exporting": "导出中...",
+      "importData": "导入数据",
+      "importing": "导入中...",
+      "resetData": "重置数据",
+      "resetting": "重置中...",
+      "dataDescription": "导出的数据包含您的学习进度、偏好设置等信息。导入数据将覆盖当前所有设置。",
+      "confirmReset": "确定要重置所有数据吗？此操作无法撤销。",
+      "exportSuccess": "导出成功",
+      "exportSuccessDescription": "您的学习数据已成功导出",
+      "exportError": "导出失败",
+      "exportErrorDescription": "无法导出数据，请稍后重试",
+      "importSuccess": "导入成功",
+      "importSuccessDescription": "您的学习数据已成功导入",
+      "importError": "导入失败",
+      "importErrorDescription": "文件格式不正确或数据损坏",
+      "resetSuccess": "重置成功",
+      "resetSuccessDescription": "所有数据已重置为默认值",
+      "resetError": "重置失败",
+      "resetErrorDescription": "无法重置数据，请稍后重试"
+    }
+  },
+  "games": {
+    "center": {
+      "title": "小游戏中心",
+      "subtitle": "通过有趣的游戏方式学习中文，让学习变得更加轻松愉快",
+      "studyTips": {
+        "title": "学习提示",
+        "description": "建议每天花费15-30分钟进行游戏学习，保持学习的连续性。不同的游戏可以帮助你从不同角度掌握中文技能。"
+      }
+    },
+    "list": {
+      "hundredWords": {
+        "title": "百字斩",
+        "description": "通过发音练习掌握常用汉字，提升语言技能"
+      },
+      "duel": {
+        "title": "语言对决",
+        "description": "与其他学习者进行实时语言对战"
+      },
+      "pronunciationChallenge": {
+        "title": "发音挑战",
+        "description": "挑战你的发音准确度，获得高分奖励"
+      },
+      "wordPuzzle": {
+        "title": "汉字拼图",
+        "description": "通过拼图游戏学习汉字结构"
+      },
+      "comingSoon": "即将推出",
+      "startGame": "开始游戏",
+      "comingSoonButton": "敬请期待"
+    },
+    "lobby": {
+      "title": "小游戏：中文对决",
+      "description": "多人在线语音抢答游戏，寓教于乐！",
+      "gameDescription": "邀请好友，通过语音识别技术进行中文句子抢答比赛。根据发音准确率和完成速度计分。",
+      "gameAlt": "中文对决游戏",
+      "createRoom": "创建房间",
+      "joinGame": "加入游戏"
+    },
+    "room": {
+      "backToLobby": "返回游戏大厅",
+      "title": "中文对决",
+      "subtitle": "语音抢答游戏 - 房间 #{gameId}",
+      "status": {
+        "waiting": "等待中",
+        "ready": "准备就绪",
+        "playing": "游戏中",
+        "finished": "游戏结束"
+      },
+      "round": "回合",
+      "waiting": {
+        "title": "等待其他玩家准备",
+        "description": "所有玩家准备就绪后游戏将自动开始",
+        "startGame": "开始游戏"
+      },
+      "playing": {
+        "title": "请朗读以下句子",
+        "description": "点击麦克风按钮开始录音，系统将评估您的发音准确度",
+        "playDemo": "播放示范",
+        "recordingStatus": {
+          "recording": "正在录音中...",
+          "clickToStart": "点击麦克风开始录音"
+        }
+      },
+      "finished": {
+        "title": "游戏结束！",
+        "description": "恭喜所有参与者，查看右侧排行榜了解最终成绩",
+        "viewResults": "查看成绩",
+        "playAgain": "再来一局"
+      },
+      "players": {
+        "title": "玩家列表",
+        "count": "({current}/{max})",
+        "me": "(我)",
+        "score": "得分: {score}",
+        "status": {
+          "ready": "已准备",
+          "notReady": "未准备"
+        }
+      },
+      "rules": {
+        "title": "游戏规则",
+        "rule1": "每轮显示一个中文句子，玩家需要准确朗读",
+        "rule2": "系统根据发音准确度和完成速度评分",
+        "rule3": "每轮限时10秒，超时自动进入下一轮",
+        "rule4": "总共5轮，最终得分最高者获胜"
+      }
+    },
+    "results": {
+      "title": "对决结果",
+      "subtitle": "房间 #{gameId}",
+      "me": "(我)",
+      "backToLobby": "返回游戏大厅",
+      "playAgain": "再来一局"
+    }
+  }
+}

@@ -1,0 +1,599 @@
+{
+  "app": {
+    "name": "Xiyu LinguaLeap"
+  },
+  "nav": {
+    "home": "Home",
+    "dictionary": "Dictionary",
+    "hundredWords": "100-Word Challenge",
+    "community": "Community",
+    "aiTeacher": "AI Teacher",
+    "listening": "Daily Listening",
+    "games": "Mini-Games",
+    "audioCollection": "Audio Collection",
+    "settings": "Preferences",
+    "searchPlaceholder": "Search content, words, posts...",
+    "accountSettings": "Account Settings",
+    "logout": "Logout",
+    "login": "Login",
+    "register": "Register"
+  },
+  "welcome": {
+    "title": "Welcome to Xiyu Teacher",
+    "subtitle": "International Chinese Teaching Platform",
+    "hundredWords": {
+      "title": "100-Word Challenge",
+      "description": "Practice Chinese pronunciation and speaking"
+    },
+    "culture": {
+      "title": "Culture Courses",
+      "description": "Learn about the rich and colorful Chinese culture"
+    },
+    "scene": {
+      "title": "Scene-based Learning",
+      "description": "Learn practical Chinese through real-life scenarios"
+    },
+    "aiTeacher": {
+      "title": "AI Teacher",
+      "description": "Communicate with the digital human assistant"
+    },
+    "listening": {
+      "title": "Daily Listening",
+      "description": "Listen to daily selected audio content"
+    }
+  },
+  "home": {
+    "hotTopics": {
+      "title": "Hot discussion this week",
+      "subtitle": "Cultural trend vane",
+      "viewMore": "See more hot topics",
+      "loadError": "Failed to load hot topics"
+    },
+    "dailyPoetry": {
+      "learnBackground": "Understand the background"
+    },
+    "community": {
+      "title": "Community Selection",
+      "viewDetails": "check the details",
+      "loadError": "Failed to load community posts"
+    },
+    "listening": {
+      "title": "Daily Chinese listening",
+      "subtitle": "Recommended in this issue",
+      "description": "Select listening materials to enhance your Chinese language sense",
+      "enterSection": "Enter the hearing area",
+      "loadError": "Failed to load listening recommendations"
+    },
+    "vocabulary": {
+      "title": "Recommended vocabulary today",
+      "learnMore": "Learn more vocabulary...",
+      "loadError": "Failed to load recommended vocabulary"
+    },
+    "errors": {
+      "poetry": "Failed to load daily poems",
+      "posts": "Failed to load community posts",
+      "listening": "Failed to load listening recommendations",
+      "vocabulary": "Failed to load recommended vocabulary"
+    },
+    "time": {
+      "ago": "forward"
+    }
+  },
+  "community": {
+    "pageTitle": "Community",
+    "backToCommunity": "Return to the community",
+    "hotTopics": {
+      "title": "Hot topics on this site"
+    },
+    "post": {
+      "placeholder": "Say something...",
+      "publishButton": "release",
+      "publishingButton": "Release...",
+      "publishError": "Release failed",
+      "likeError": "Failed to like",
+      "loadError": "The post cannot be loaded, please try again later.",
+      "loadPostsError": "Failed to get the post",
+      "anonymousUser": "Anonymous",
+      "verified": "Certified"
+    },
+    "tabs": {
+      "latest": "up to date",
+      "trending": "Popular"
+    },
+    "comments": {
+      "title": "Comment",
+      "placeholder": "Write down your thoughts...",
+      "commentPlaceholder": "Write a comment",
+      "submitButton": "Leave a comment",
+      "sendButton": "send",
+      "loadError": "Failed to get comments",
+      "submitError": "Failed to leave a comment",
+      "currentUser": "I"
+    },
+    "actions": {
+      "comment": "Comment",
+      "like": "Like"
+    }
+  },
+  "listening": {
+    "daily": {
+      "title": "Daily listening",
+      "hotRecommendations": "Popular Recommendations",
+      "hskExams": "HSK Exams",
+      "loadError": "Daily listening data cannot be loaded, please try again later."
+    },
+    "content": {
+      "backToListening": "Return to the listening area",
+      "audioPlay": "Audio playback",
+      "videoPlayer": "Video player",
+      "clickToPlay": "Click to play video content",
+      "transcript": "Listening text",
+      "transcriptDescription": "Follow audio reading to improve comprehension",
+      "showTranscript": "Show text",
+      "hideTranscript": "Hide text",
+      "studyTips": "Study Suggestions",
+      "relatedContent": "Related content",
+      "comments": "Comment",
+      "writeThoughts": "Write down your thoughts...",
+      "publishComment": "Leave a comment",
+      "currentUser": "I",
+      "difficulty": {
+        "beginner": "primary",
+        "intermediate": "intermediate",
+        "advanced": "advanced"
+      },
+      "studySteps": {
+        "step1": "The first time: listen attentively, don’t read the text, understand the general meaning",
+        "step2": "Second time: Listen while reading the text, pay attention to pronunciation and tone",
+        "step3": "The third time: follow-up exercises, imitate pronunciation and tone"
+      },
+      "actions": {
+        "download": "Download audio",
+        "share": "share"
+      },
+      "relatedItems": {
+        "calligraphy": "Chinese calligraphy art",
+        "festivals": "Traditional festival customs",
+        "poetry": "Reciting ancient poems",
+        "video": "video",
+        "audio": "Audio"
+      }
+    },
+    "categories": {
+      "title": "Album classification",
+      "textbooks": "Chinese textbooks",
+      "news": "Chinese News",
+      "culture": "Chinese Culture",
+      "subCategories": {
+        "hskListening": "HSK exam listening",
+        "hskResources": "HSK Textbook Resources",
+        "cctvNews": "CCTV News",
+        "localNews": "Local News",
+        "socialLife": "Social life",
+        "traditionalCulture": "Traditional culture",
+        "modernChina": "Contemporary China"
+      }
+    },
+    "level": {
+      "title": "Please select your Chinese language level",
+      "beginner": "Zero foundation",
+      "hsk1-2": "HSK Level 1-2",
+      "hsk3-4": "HSK Level 3-4",
+      "hsk5-6": "HSK Level 5-6",
+      "advanced": "advanced",
+      "messages": {
+        "general": "very good! I will provide you with content that suits your level.",
+        "beginnerEncouragement": "Learning Chinese from scratch is great! I will teach you the basics slowly.",
+        "advancedEncouragement": "Wow! You are already at the advanced level, let us improve our professionalism together!"
+      }
+    }
+  },
+  "dictionary": {
+    "searchPlaceholder": "Search terms",
+    "searchButton": "search",
+    "searchingButton": "Searching...",
+    "playAudio": "Play audio",
+    "followReading": "Follow",
+    "writeCharacter": "Writing",
+    "baikeLink": "View on Baidu Baike",
+    "strokeOrder": "Stroke order demonstration",
+    "strokeOrderLoading": "Loading stroke-order animation...",
+    "strokeOrderNoChinese": "No Chinese character is available for stroke-order animation.",
+    "strokeOrderLoadFailed": "Failed to load stroke-order animation. Please try again later.",
+    "noResults": "No results found",
+    "noResultsDescription": "Please try other keywords.",
+    "errors": {
+      "searchFailed": "Search failed",
+      "searchFailedDescription": "Unable to obtain dictionary data",
+      "pronunciationFailed": "Evaluation failed",
+      "pronunciationFailedDescription": "Unable to complete pronunciation evaluation",
+      "strokesFailed": "Check failed",
+      "strokesFailedDescription": "Unable to complete stroke check"
+    },
+    "feedback": {
+      "pronunciationCorrect": "Pronunciation correctly",
+      "pronunciationNeedsImprovement": "Pronunciation needs improvement",
+      "strokeOrderCorrect": "Correct stroke order",
+      "strokeOrderIncorrect": "There are errors in strokes"
+    }
+  },
+  "duel": {
+    "title": "Start a language showdown",
+    "gameTitle": "Language showdown",
+    "playerNamesPlaceholder": "Enter the player name, separated by commas",
+    "targetScorePlaceholder": "Target score, default is 3",
+    "startButton": "Start the showdown",
+    "startRecording": "Start recording",
+    "stopAndSubmit": "Stop and submit",
+    "playAgain": "Another round",
+    "currentSentence": "Current sentence:",
+    "currentTurn": "It's your turn:",
+    "scoreTitle": "Score (target {target})",
+    "winner": "Winner:",
+    "score": "Score {score}",
+    "errors": {
+      "enterPlayerNames": "Please enter the player name, separate it with commas",
+      "cannotStartGame": "Can't start the game",
+      "recordingUnavailable": "Recording function is not available",
+      "recordingUnavailableDescription": "Please check the microphone permission settings",
+      "recordingInstanceUnavailable": "Unable to obtain recording instance",
+      "submitFailed": "Submission failed"
+    }
+  },
+  "pronunciation": {
+    "title": "Hundred-character slash",
+    "welcomeMessage": "Welcome to Hundred Character Chop. Please select your Chinese proficiency first, and then we can start practicing!",
+    "startPractice": "Start practicing",
+    "practiceResults": "Practice results",
+    "returnToPracticeSelection": "Return to practice selection",
+    "currentScore": "Current score:",
+    "progress": "schedule",
+    "preparingRecording": "Preparing recording equipment, please wait...",
+    "loadingVocabulary": "Loading vocabulary...",
+    "recording": "Recording...",
+    "listenPronunciation": "Listen to the pronunciation",
+    "startRecording": "Click to start",
+    "stopRecording": "Stop recording",
+    "practiceComplete": "Practice is completed! Your score is {correct}/{total}. Check out your detailed results!",
+    "welcomeBack": "Welcome back to Hundred Character Chop. Please select your Chinese proficiency or start a new practice!",
+    "nextWord": "Please read the next word: \"{word}\"",
+    "retryWord": "Try again: \"{word}\"",
+    "startPracticeWord": "Let's start practicing! Please read this word: \"{word}\"",
+    "noVocabularyAvailable": "Sorry, there are currently no vocabulary to practice. You can try to select another level.",
+    "levelPrepared": "{count} {level} word exercises have been prepared for you",
+    "noVocabularyForLevel": "There are no vocabulary available at the current level, please try other levels.",
+    "levels": {
+      "beginner": "primary",
+      "hsk1-2": "HSK Level 1-2",
+      "hsk3-4": "HSK Level 3-4",
+      "hsk5-6": "HSK Level 5-6",
+      "advanced": "advanced"
+    },
+    "errors": {
+      "noVocabulary": "No vocabulary",
+      "noVocabularyDescription": "There are no vocabulary available at the current level, please try other levels.",
+      "dataLoadError": "Data loading error",
+      "dataLoadErrorDescription": "Cannot load vocabulary data, please try again later",
+      "cannotStartPractice": "Can't start practicing",
+      "cannotStartPracticeDescription": "There is no vocabulary to practice. Please select another level or check network connection.",
+      "scoreDetailsFailed": "Failed to get detailed score",
+      "scoreDetailsFailedDescription": "The basic scoring information will be displayed.",
+      "audioPlayError": "Audio playback error",
+      "audioPlayErrorDescription": "Unable to play demonstration audio",
+      "recordingUnavailable": "Recording function is not available",
+      "recordingUnavailableDescription": "The recording function cannot be initialized, please check the microphone permission settings.",
+      "verificationFailed": "Sorry, there was a problem when verifying the pronunciation. Please try again."
+    },
+    "scoreDisplay": {
+      "moduleTitle": "Hundred-character slash",
+      "score": "Score",
+      "accuracy": "Accuracy",
+      "completionTime": "Finished time",
+      "xpEarned": "Gain experience",
+      "streakDays": "Learning Continuous",
+      "days": "sky",
+      "pronunciationScore": "Pronunciation Rating",
+      "toneScore": "Tone Rating",
+      "fluencyScore": "Fluency rating",
+      "nextLevelProgress": "Next level progress",
+      "nextLevelDescription": "Get {remaining}% experience value to upgrade",
+      "noDataFound": "No exercise data found",
+      "messages": {
+        "excellent": "marvelous! Your performance is excellent!",
+        "good": "well done! Keep working hard!",
+        "fair": "A good try! There is still room for improvement.",
+        "needsImprovement": "Keep practicing and you will improve!"
+      }
+    }
+  },
+  "auth": {
+    "appName": "Wisdom Stars",
+    "login": {
+      "title": "Log in",
+      "subtitle": "Welcome back! Please log in to your account",
+      "description": "Enter your email and password to access your account",
+      "emailLabel": "Email address",
+      "emailPlaceholder": "your.email@example.com",
+      "passwordLabel": "password",
+      "passwordPlaceholder": "Enter your password",
+      "rememberMe": "Remember me",
+      "forgotPassword": "forget the password?",
+      "loginButton": "Log in",
+      "noAccount": "Don't have an account yet?",
+      "registerLink": "Register now",
+      "success": "Login successfully",
+      "error": "Login failed, please check the information"
+    },
+    "register": {
+      "title": "register",
+      "subtitle": "Create your study account and start your Chinese learning journey",
+      "description": "Fill in the following information to create your account",
+      "usernameLabel": "username",
+      "usernamePlaceholder": "Choose a username",
+      "emailLabel": "Email address",
+      "emailPlaceholder": "your.email@example.com",
+      "passwordLabel": "password",
+      "passwordPlaceholder": "Create a strong password",
+      "confirmPasswordLabel": "Confirm Password",
+      "confirmPasswordPlaceholder": "Enter your password again",
+      "agreeToTerms": "I agree",
+      "termsOfService": "Terms of Service",
+      "and": "and",
+      "privacyPolicy": "Privacy Policy",
+      "createAccountButton": "create Account",
+      "hasAccount": "Already have an account?",
+      "loginLink": "Log in now",
+      "success": "Account created successfully",
+      "error": "Registration failed, please try again"
+    }
+  },
+  "settings": {
+    "account": {
+      "backToHome": "Return to home page",
+      "verified": "Verified",
+      "joinedOn": "Joined on",
+      "learningStats": "Learn statistics",
+      "studyDays": "Study days",
+      "vocabulary": "Vocabulary",
+      "listeningTime": "Listening duration",
+      "communityPosts": "Community Posts",
+      "basicInfo": "Basic information",
+      "basicInfoDescription": "Manage your profile information",
+      "editProfile": "Edit information",
+      "cancelEdit": "Cancel Edit",
+      "usernameLabel": "username",
+      "emailLabel": "Email address",
+      "locationLabel": "location",
+      "bioLabel": "Personal Profile",
+      "saveChanges": "Save changes",
+      "securitySettings": "Security settings",
+      "securityDescription": "Manage your account security",
+      "password": "password",
+      "passwordLastChanged": "Last changed: 30 days ago",
+      "changePassword": "change password",
+      "twoFactorAuth": "Two-step verification",
+      "twoFactorDescription": "Add extra protection to your account",
+      "enable": "Enable",
+      "loginDevices": "Log in to the device",
+      "loginDevicesDescription": "Manage logged-in devices",
+      "viewDevices": "View the device",
+      "dangerZone": "Dangerous operations",
+      "dangerDescription": "These operations are irreversible, please be careful",
+      "deleteAccount": "Delete an account",
+      "deleteAccountDescription": "Permanently delete your account and all data",
+      "deleteAccountButton": "Delete an account"
+    },
+    "preferences": {
+      "backToHome": "Return to home page",
+      "title": "Preferences",
+      "subtitle": "Personalize your learning experience",
+      "saveSettings": "Save settings",
+      "general": "General settings",
+      "generalDescription": "Language, topics, and display preferences",
+      "interfaceLanguage": "Interface language",
+      "simplifiedChinese": "Simplified Chinese",
+      "traditionalChinese": "Traditional Chinese",
+      "english": "English",
+      "japanese": "Japanese",
+      "korean": "korean",
+      "themeAppearance": "Theme Appearance",
+      "lightMode": "Light-colored mode",
+      "darkMode": "Dark Mode",
+      "followSystem": "Follow the system",
+      "fontSize": "Font size",
+      "audio": "Audio settings",
+      "audioDescription": "Listening and media playback preferences",
+      "playbackSpeed": "Playback speed",
+      "autoPlay": "Automatic playback",
+      "autoPlayDescription": "Playback automatically starts when entering the listening page",
+      "notifications": "Notification Settings",
+      "notificationsDescription": "Manage the types of notifications you receive",
+      "dailyReminder": "Daily study reminder",
+      "dailyReminderDescription": "Remind you to keep your study habits",
+      "newContent": "New content notification",
+      "newContentDescription": "Notify when new listening or articles are available",
+      "communityUpdates": "Community News",
+      "communityUpdatesDescription": "Notify users who follow you when they post new content",
+      "achievements": "Achievement notice",
+      "achievementsDescription": "Notify you of new achievements",
+      "privacy": "Privacy settings",
+      "privacyDescription": "Control your information visibility",
+      "publicProfile": "Public profile",
+      "publicProfileDescription": "Other users can view your basic information",
+      "showProgress": "Show learning progress",
+      "showProgressDescription": "Show learning statistics in profile",
+      "allowMessages": "Allow private messages",
+      "allowMessagesDescription": "Other users can send you private messages",
+      "learning": "Learning preferences",
+      "learningDescription": "Personalize your learning experience",
+      "difficultyLevel": "Difficulty level",
+      "beginner": "Junior (HSK 1-2)",
+      "intermediate": "Intermediate (HSK 3-4)",
+      "advanced": "Advanced (HSK 5-6)",
+      "nativeLevel": "Native language level",
+      "dailyGoal": "Daily learning goals (minutes)",
+      "15minutes": "15 minutes",
+      "30minutes": "30 minutes",
+      "1hour": "1 hour",
+      "2hours": "2 hours",
+      "contentType": "Preferred content types",
+      "mixedContent": "Mixed content",
+      "listeningPriority": "Listening priority",
+      "readingPriority": "Reading priority",
+      "cultureContent": "Cultural content",
+      "newsContent": "News"
+    },
+    "panel": {
+      "userInfo": "User Information",
+      "loginStatus": "Login status",
+      "loggedIn": "Logged in",
+      "notLoggedIn": "Not logged in",
+      "username": "username",
+      "learningStats": "Learn statistics",
+      "completedLessons": "Completed courses",
+      "studyTimeHours": "Study duration (hours)",
+      "streakDays": "Continuous study days",
+      "vocabularyMastered": "Master vocabulary",
+      "lastStudy": "Last study: {days} days ago",
+      "activeStreak": "Continuous learning",
+      "appSettings": "Apply settings",
+      "theme": "theme",
+      "light": "Light color",
+      "dark": "Dark",
+      "system": "Follow the system",
+      "interfaceLanguage": "Interface language",
+      "chinese": "Chinese",
+      "english": "English",
+      "chineseProficiency": "Chinese level",
+      "beginnerLevel": "beginner",
+      "hsk1-2": "HSK 1-2",
+      "hsk3-4": "HSK 3-4",
+      "hsk5-6": "HSK 5-6",
+      "advancedLevel": "advanced",
+      "showDigitalHuman": "Show digital people",
+      "showDigitalHumanDescription": "Display AI Digital Assistant on supported page",
+      "soundEffects": "Sound effects",
+      "soundEffectsDescription": "Enable in-app voice and voice feedback",
+      "autoSaveProgress": "Automatically save progress",
+      "autoSaveProgressDescription": "Automatically save learning progress to local",
+      "dataManagement": "Data Management",
+      "storageUsage": "Storage usage",
+      "storageUsed": "{used} MB / {total} MB used",
+      "exportData": "Export data",
+      "exporting": "Exporting...",
+      "importData": "Import data",
+      "importing": "Importing...",
+      "resetData": "Reset data",
+      "resetting": "Reset...",
+      "dataDescription": "The exported data contains information about your learning progress, preferences, and more. Importing data will overwrite all current settings.",
+      "confirmReset": "Are you sure you want to reset all data? This operation cannot be cancelled.",
+      "exportSuccess": "Export successfully",
+      "exportSuccessDescription": "Your learning data has been exported successfully",
+      "exportError": "Export failed",
+      "exportErrorDescription": "The data cannot be exported, please try again later",
+      "importSuccess": "Import successfully",
+      "importSuccessDescription": "Your learning data has been successfully imported",
+      "importError": "Import failed",
+      "importErrorDescription": "Incorrect file format or corrupt data",
+      "resetSuccess": "Reset successfully",
+      "resetSuccessDescription": "All data has been reset to default values",
+      "resetError": "Reset failed",
+      "resetErrorDescription": "The data cannot be reset, please try again later"
+    }
+  },
+  "games": {
+    "center": {
+      "title": "Mini Game Center",
+      "subtitle": "Learn Chinese through interesting games, make learning easier and more enjoyable",
+      "studyTips": {
+        "title": "Learning Tips",
+        "description": "It is recommended to spend 15-30 minutes per day on game learning to maintain the continuity of learning. Different games can help you master Chinese skills from different angles."
+      }
+    },
+    "list": {
+      "hundredWords": {
+        "title": "Hundred-character slash",
+        "description": "Master commonly used Chinese characters through pronunciation practice and improve language skills"
+      },
+      "duel": {
+        "title": "Language showdown",
+        "description": "Real-time language battles with other learners"
+      },
+      "pronunciationChallenge": {
+        "title": "Pronunciation Challenge",
+        "description": "Challenge your pronunciation accuracy and get high score rewards"
+      },
+      "wordPuzzle": {
+        "title": "Chinese character puzzle",
+        "description": "Learn Chinese character structure through puzzle game"
+      },
+      "comingSoon": "coming soon",
+      "startGame": "Start the game",
+      "comingSoonButton": "Stay tuned"
+    },
+    "lobby": {
+      "title": "Mini Game: Chinese Showdown",
+      "description": "Multiplayer online voice-answer game, with fun!",
+      "gameDescription": "Invite friends to conduct a Chinese sentence quiz competition through voice recognition technology. Scoring based on pronunciation accuracy and completion speed.",
+      "gameAlt": "Chinese showdown game",
+      "createRoom": "Create a room",
+      "joinGame": "Join the game"
+    },
+    "room": {
+      "backToLobby": "Return to the game hall",
+      "title": "Chinese showdown",
+      "subtitle": "Voice answer game - Room #{gameId}",
+      "status": {
+        "waiting": "Waiting",
+        "ready": "Ready to be",
+        "playing": "In the game",
+        "finished": "game over"
+      },
+      "round": "round",
+      "waiting": {
+        "title": "Wait for other players to prepare",
+        "description": "The game will automatically start when all players are ready",
+        "startGame": "Start the game"
+      },
+      "playing": {
+        "title": "Please read the following sentence",
+        "description": "Click the microphone button to start recording, the system will evaluate your pronunciation accuracy",
+        "playDemo": "Playback demonstration",
+        "recordingStatus": {
+          "recording": "In recording...",
+          "clickToStart": "Click on the microphone to start recording"
+        }
+      },
+      "finished": {
+        "title": "game over!",
+        "description": "Congratulations to all participants, check the rankings on the right to see the final results",
+        "viewResults": "Check the results",
+        "playAgain": "Another round"
+      },
+      "players": {
+        "title": "Player list",
+        "count": "({current}/{max})",
+        "me": "(I)",
+        "score": "Score: {score}",
+        "status": {
+          "ready": "Prepared",
+          "notReady": "Not prepared"
+        }
+      },
+      "rules": {
+        "title": "Game rules",
+        "rule1": "A Chinese sentence is displayed in each round, and players need to read it accurately",
+        "rule2": "The system scores based on pronunciation accuracy and completion speed",
+        "rule3": "Each round is limited to 10 seconds, and the timeout will automatically enter the next round",
+        "rule4": "A total of 5 rounds, the final scorer wins"
+      }
+    },
+    "results": {
+      "title": "The showdown result",
+      "subtitle": "Room #{gameId}",
+      "me": "(I)",
+      "backToLobby": "Return to the game hall",
+      "playAgain": "Another round"
+    }
+  }
+}

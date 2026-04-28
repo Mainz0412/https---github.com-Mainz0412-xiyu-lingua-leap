@@ -1,0 +1,30 @@
+# =================================================
+# CCPP (Chinese Character Pronunciation & Pitch)
+# .gitignore
+# =================================================
+
+# 忽略模型文件
+# 这些是预训练的模型或在运行时下载的模型缓存，体积较大，不应纳入版本控制。
+model.h5
+model.json
+models/
+chinese/
+
+# 忽略用户输入和程序输出
+# 这些目录用于存放原始音频、处理后的音频片段和中间文件。
+input/
+output/
+separated/
+ref/
+ori/
+
+# 忽略通用的 Python 缓存文件
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# 忽略特定的开发环境文件（如果未来使用）
+.env
+.venv
+venv
